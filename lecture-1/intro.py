@@ -13,6 +13,6 @@ for w in words:
     else:
         new[bigram] = 0 + 1
 
-print(sorted(new.items(),key=lambda kv : kv[1])) # 1 to sort by value , 0 to sort by key
+print(sorted(new.items(),key=lambda kv : -kv[1])) # 1 to sort by value , 0 to sort by key
 
 # end char can never be first char of a bigram and start char can never be second char of bigram
