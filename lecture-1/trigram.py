@@ -74,7 +74,9 @@ for i in range(10):
 #     logprob = torch.log(prob)
 #     log_likelihood += logprob
 #     n += 1
-#     print(f'{ch1}{ch2}{ch3}: {prob:.4f} {logprob:.4f}')
+#     print(f'{ch1}{ch2}
+# 
+# {ch3}: {prob:.4f} {logprob:.4f}')
 
 # print(f'{log_likelihood=}')
 # nll = -log_likelihood
